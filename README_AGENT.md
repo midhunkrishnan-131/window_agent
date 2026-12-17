@@ -9,7 +9,6 @@
 
 ## Quick Enrollment & Execution (Windows PowerShell)
 ```powershell
-cd windows_agent
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
